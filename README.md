@@ -1,9 +1,3 @@
-Copy everything below directly into your GitHub `README.md` file.
-
-markdown
-
-````markdown
-
 # Namebase Wallet CLI – Command Reference
 
 A practical reference for the Namebase Wallet console on Ubuntu, covering wallet management, HNS transactions, Handshake name auctions, bid repair and blockchain information.
@@ -609,4 +603,3 @@ Command availability, argument formats and behavior may vary between versions.
 Descriptions are practical interpretations of the available command names and syntax, not guarantees of undocumented behavior.
 
 Always verify auction state, transaction details and wallet backups before performing irreversible blockchain operations.
-````
