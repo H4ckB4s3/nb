@@ -16,7 +16,8 @@ A practical reference for the Namebase Wallet console on Ubuntu, covering wallet
 8. [Signing and Advanced Transactions](#8-signing-and-advanced-transactions)
 9. [Bid Troubleshooting Workflow](#9-bid-troubleshooting-workflow)
 10. [Ubuntu Process Management](#10-ubuntu-process-management)
-11. [Quick Command Reference](#11-quick-command-reference)
+11. [Restart AppImage](#11-restart-appimage)
+12. [Quick Command Reference](#12-quick-command-reference)
 
 ---
 
@@ -564,14 +565,15 @@ Never delete this directory as a troubleshooting shortcut. It may contain wallet
 ---
 
 ## 11. Restart AppImage 
+
 Restart Namebase on Ubuntu Without Rebooting
 1. Kill all Namebase processes
 
 Open a terminal and run:
 
-bash
+```bash
 pkill -9 -f -i namebase
-
+```
 
 This forcefully terminates all processes whose command line contains namebase.
 
@@ -579,9 +581,9 @@ This forcefully terminates all processes whose command line contains namebase.
 
 Run:
 
-bash
+```bash
 pgrep -af -i namebase
-
+```
 
 If no processes are returned, Namebase has been completely stopped.
 
