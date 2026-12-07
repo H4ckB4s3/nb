@@ -563,7 +563,35 @@ Never delete this directory as a troubleshooting shortcut. It may contain wallet
 
 ---
 
-## 11. Quick Command Reference
+## 11. Restart AppImage 
+Restart Namebase on Ubuntu Without Rebooting
+1. Kill all Namebase processes
+
+Open a terminal and run:
+
+bash
+pkill -9 -f -i namebase
+
+
+This forcefully terminates all processes whose command line contains namebase.
+
+2. Check that everything is stopped
+
+Run:
+
+bash
+pgrep -af -i namebase
+
+
+If no processes are returned, Namebase has been completely stopped.
+
+3. Restart Namebase
+
+Launch Namebase again from the Ubuntu application menu or using your usual startup command.
+
+Note: This procedure does not delete your Namebase data or configuration.
+
+## 12. Quick Command Reference
 
 | Task | Command |
 |---|---|
